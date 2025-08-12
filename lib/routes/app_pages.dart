@@ -1,15 +1,17 @@
 import 'package:flutter_chat_app/routes/app_routes.dart';
-import 'package:flutter_chat_app/views/auth/login_view.dart';
-import 'package:flutter_chat_app/views/splash_view.dart';
 import 'package:get/get.dart';
 import 'package:get/get_navigation/src/routes/get_route.dart';
+
+import '../views/auth/login_view.dart';
+import '../views/auth/register_view.dart';
+import '../views/splash_view.dart';
 
 class AppPages {
   static const initial = AppRoutes.splash;
   static final routes = [
     GetPage(name: AppRoutes.splash, page: () => const SplashView()),
     GetPage(name: AppRoutes.login, page: () => const LoginView()),
-    // GetPage(name: AppRoutes.register, page: () => const RegisterView()),
+    GetPage(name: AppRoutes.register, page: () => const RegisterView()),
     // GetPage(
     //   name: AppRoutes.forgotPassword,
     //   page: () => const ForgotPasswordView(),
