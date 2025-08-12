@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_chat_app/routes/app_routes.dart';
 import 'package:flutter_chat_app/theme/app_theme.dart';
-import 'package:get/get.dart';
 
 class SplashView extends StatefulWidget {
   const SplashView({super.key});
