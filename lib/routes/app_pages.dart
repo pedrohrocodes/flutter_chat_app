@@ -1,11 +1,12 @@
-import 'package:flutter_chat_app/routes/app_routes.dart';
 import 'package:get/get.dart';
-import 'package:get/get_navigation/src/routes/get_route.dart';
 
+import '../controllers/profile_controller.dart';
 import '../views/auth/forgot_password_view.dart';
 import '../views/auth/login_view.dart';
 import '../views/auth/register_view.dart';
+import '../views/profile_view.dart';
 import '../views/splash_view.dart';
+import 'app_routes.dart';
 
 class AppPages {
   static const initial = AppRoutes.splash;
@@ -35,13 +36,13 @@ class AppPages {
     //     Get.put(MainController());
     //   }),
     // ),
-    // GetPage(
-    //   name: AppRoutes.profile,
-    //   page: () => const ProfileView(),
-    //   binding: BindingsBuilder(() {
-    //     Get.put(ProfileController());
-    //   }),
-    // ),
+    GetPage(
+      name: AppRoutes.profile,
+      page: () => const ProfileView(),
+      binding: BindingsBuilder(() {
+        Get.put(ProfileController());
+      }),
+    ),
     // GetPage(
     //   name: AppRoutes.chat,
     //   page: () => const ChatView(),

@@ -178,7 +178,7 @@ class _RegisterViewState extends State<RegisterView> {
                               if (_formKey.currentState?.validate() ?? false) {
                                 _authController.registerInWithEmailAndPassoword(
                                   _emailController.text.trim().toLowerCase(),
-                                  _confirmPasswordController.text,
+                                  _passwordController.text,
                                   _displayNameController.text,
                                 );
                               }

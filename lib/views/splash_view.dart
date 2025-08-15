@@ -48,7 +48,7 @@ class _SplashViewState extends State<SplashView>
     await Future.delayed(Duration(milliseconds: 500));
 
     if (authController.isAuthenticated) {
-      Get.offAllNamed(AppRoutes.forgotPassword);
+      Get.offAllNamed(AppRoutes.profile);
     } else {
       Get.offAllNamed(AppRoutes.login);
     }

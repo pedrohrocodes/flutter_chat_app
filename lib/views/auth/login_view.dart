@@ -129,7 +129,7 @@ class _LoginViewState extends State<LoginView> {
                           : () {
                               if (_formKey.currentState?.validate() ?? false) {
                                 _authController.signInWithEmailAndPassoword(
-                                  _emailController.text.trim(),
+                                  _emailController.text.trim().toLowerCase(),
                                   _passwordController.text,
                                 );
                               }

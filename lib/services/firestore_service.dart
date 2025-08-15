@@ -37,7 +37,7 @@ class FirestoreService {
       if (doc.exists) {
         await _firestore.collection('users').doc(userId).update({
           'isOnline': isOnline,
-          'lastSeen': DateTime.now().millisecondsSinceEpoch,
+          'lastSeen': DateTime.now(),
         });
       }
     } catch (e) {
@@ -50,6 +50,22 @@ class FirestoreService {
       await _firestore.collection('users').doc(userId).delete();
     } catch (e) {
       throw Exception('Failed to Delete User: ${e.toString()}');
+    }
+  }
+
+  Stream<UserModel?> getUserStream(String userId) {
+    return _firestore
+        .collection('users')
+        .doc(userId)
+        .snapshots()
+        .map((doc) => doc.exists ? UserModel.fromMap(doc.data()!) : null);
+  }
+
+  Future<void> updateuser(UserModel user) async {
+    try {
+      await _firestore.collection('users').doc(user.id).update(user.toMap());
+    } catch (e) {
+      throw Exception('Failed to Update User');
     }
   }
 }
