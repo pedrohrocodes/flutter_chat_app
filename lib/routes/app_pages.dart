@@ -4,7 +4,8 @@ import '../controllers/profile_controller.dart';
 import '../views/auth/forgot_password_view.dart';
 import '../views/auth/login_view.dart';
 import '../views/auth/register_view.dart';
-import '../views/profile_view.dart';
+import '../views/profile/change_password_view.dart';
+import '../views/profile/profile_view.dart';
 import '../views/splash_view.dart';
 import 'app_routes.dart';
 
@@ -18,10 +19,10 @@ class AppPages {
       name: AppRoutes.forgotPassword,
       page: () => const ForgotPasswordView(),
     ),
-    // GetPage(
-    //   name: AppRoutes.changePassword,
-    //   page: () => const ChangePasowordView(),
-    // ),
+    GetPage(
+      name: AppRoutes.changePassword,
+      page: () => const ChangePasswordView(),
+    ),
     // GetPage(
     //   name: AppRoutes.home,
     //   page: () => const HomeView(),

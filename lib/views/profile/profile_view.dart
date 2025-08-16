@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_chat_app/routes/app_routes.dart';
 import 'package:flutter_chat_app/theme/app_theme.dart';
 import 'package:get/get.dart';
 
-import '../controllers/profile_controller.dart';
+import '../../controllers/profile_controller.dart';
 
 class ProfileView extends GetView<ProfileController> {
   const ProfileView({super.key});
@@ -219,7 +220,7 @@ class ProfileView extends GetView<ProfileController> {
                       ),
                       title: Text('Change Password'),
                       trailing: Icon(Icons.arrow_forward_ios),
-                      onTap: () => Get.toNamed('/change-password'),
+                      onTap: () => Get.toNamed(AppRoutes.changePassword),
                     ),
                     Divider(height: 1, color: Colors.grey),
                     ListTile(
